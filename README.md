@@ -41,4 +41,5 @@
 | 6 | **Code Management & CI/CD** | GitHub | Integrated with both ADF and Databricks |
 | 7 | **Consumption** | Databricks Dashboard<br>Databricks Genie Agents<br>Databricks Genie One | Dashboard: reports on the Gold tables<br>Genie Agents: query the tables using natural language<br>Genie One: serves business users in natural language, in a single UI |
 
-![CareSync Architecture](CareSync_Architecture.png)
+<img width="1568" height="686" alt="image" src="https://github.com/user-attachments/assets/9b5ffdbb-60c6-422e-b93a-20296cc77b01" />
+
