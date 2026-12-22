@@ -21,11 +21,11 @@
 
 ---
 
-## Solution Framework
+## Solution Design
 
-1. **Metadata-driven ingestion:** we are going to build a metadata-driven ADF framework to ingest data from Postgres and CSV sources using control tables (daily full and incremental loads too).
-2. **Layered cleaning:** the data we load will be cleaned and organised step by step (raw → cleaned → verified → business-ready, in 3 layers) using ADF and Databricks.
-3. **Tracking and alerts:** every load is tracked automatically, and a status email is sent out, so if there's any problem in a data load, we are notified immediately.
+1. **Metadata-driven ingestion:** build a metadata-driven ADF framework to ingest data from Postgres and CSV sources using control tables (daily full and incremental loads too).
+2. **Layered cleaning:** the data I load will be cleaned and organised step by step (raw → cleaned → verified → business-ready, in 3 layers) using ADF and Databricks.
+3. **Tracking and alerts:** every load is tracked automatically, and a status email is sent out, so if there's any problem in a data load, I will be notified immediately.
 
 ---
 
